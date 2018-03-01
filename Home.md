@@ -1,5 +1,3 @@
-## Welcome! We are Dreaming Androids.
-
 # Our team : 
 * Eugene Zayats, PO & TL
 * Anastasia Lagno, SM
